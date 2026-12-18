@@ -20,9 +20,7 @@
 
 ## Arxitektura
 
-```
-
-```
+![Arxitektura](/images/architecture.png)
 
 | Qat | Sinif | Vəzifə |
 | --- | ----- | ------ |
@@ -32,17 +30,17 @@
 | Entity | `StudentEntity` | `teams` cədvəlinə JPA uyğunlaşdırması |
 | DTO | `StudentRequestDto`, `StudentResponseDto`, `SuccessDto<T>` | API giriş/çıxış modelləri |
 
+---
+
 ### Sorğunun axını (tələbə yaratmaq)
 
-```
+![Sorğunun axını](images/create-student-flow.png)
 
-```
+---
 
 ### Verilənlər bazası sxemi
 
-```
-
-```
+![Verilənlər bazası sxemi](images/database-schema.png)
 
 `teams` cədvəli Hibernate tərəfindən başlanğıcda avtomatik yaradılır. Verilənlər bazasının özü əvvəlcədən mövcud olmalıdır.
 
